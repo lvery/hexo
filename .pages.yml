@@ -1,0 +1,37 @@
+
+content:
+  - name: posts
+    label: 博客文章
+    type: collection
+    path: source/_posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date, categories, tags]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: date
+        label: 发布时间
+        type: date
+        required: true
+      - name: updated
+        label: 更新时间
+        type: date
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: categories
+        label: 分类
+        type: string
+        list: true
+      - name: body
+        label: 正文
+        type: rich-text
