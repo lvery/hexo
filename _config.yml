@@ -14,6 +14,12 @@ pretty_urls:
   trailing_html: true
 
 theme: butterfly
+theme_config:
+  aside:
+    card_author:
+      button:
+        link: https://github.com/lvery
+
 source_dir: source
 public_dir: public
 tag_dir: tags
